@@ -9,9 +9,7 @@ SOURCES= main.cc
 #objects
 OBJECTS=
 # compilation
-.SUFFIXES:
-.SUFFIXES: .h .cc .o
-.cc.o:  $*.cc
+%.o: %.cc
 	$(CCCOM) -c $(CCFLAGS) -I$(SBD_INCLUDE_DIR) $<
 ###############################################################
 diag: clean main.o $(OBJECTS)
