@@ -16,6 +16,6 @@ diag: clean main.o $(OBJECTS)
 	$(CCCOM) $(CCFLAGS) -o diag main.o $(OBJECTS) $(LIBFLAGS)
 
 clean:
-	rm -f main.o
+	rm -f main.o diag
 
 ###############################################################
